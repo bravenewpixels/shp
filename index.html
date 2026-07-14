@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHP</title>
+  <style>
+    @font-face {
+      font-family: "Roboto";
+      font-style: normal;
+      font-weight: 300;
+      src: url("https://shp.tv/assets/fonts/roboto-v27-latin-300.woff2") format("woff2"),
+           url("https://shp.tv/assets/fonts/roboto-v27-latin-300.woff") format("woff");
+      font-display: swap;
+    }
+
+    :root {
+      color: #3c3938;
+      background: #fff;
+      font-family: "Roboto", sans-serif;
+      font-weight: 300;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      font-family: "Roboto", sans-serif;
+      font-weight: 300;
+      line-height: 2;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(1.25rem, 3vw, 2.25rem);
+      width: min(80vw, 32rem);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    img {
+      display: block;
+      width: min(30vw, 18rem);
+      min-width: 9rem;
+      height: auto;
+    }
+
+    p {
+      margin: 0;
+      color: #3c3938;
+      font-size: clamp(1.3rem, 2.4vw, 2.1rem);
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="SHP coming soon">
+    <img src="shp-logo-pink.svg" alt="SHP">
+    <p>stay tuned</p>
+  </main>
+</body>
+</html>
